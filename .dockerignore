@@ -29,6 +29,7 @@
 /tests
 
 # --- Sensitive Info ---
+/config
 **/.env*
 **/*.pem
 **/certs
